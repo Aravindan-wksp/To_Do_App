@@ -1,0 +1,24 @@
+# Ignore virtual environment
+venv/
+env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE/editor configs (optional but recommended)
+.vscode/
+.idea/
+
+# Ignore distribution/build files
+build/
+dist/
+*.egg-info/
+
+
+# Ignore SQLite database files
+*.db
+*.sqlite
+*.sqlite3
