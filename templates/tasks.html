@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>
+                Main - Tasks
+            </title>
+            <link rel="stylesheet" href="static/main.css">
+        </head>
+        <body>
+            <!-- Flash messages -->
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <div class="alert alert-{{ category }}">
+                            {{ message }}
+                        </div>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+
+            <form class="task-form" method="POST">
+                <h2>
+                    Create Task
+                </h2><br><br>
+                <label for="taskname">Task Name</label>
+                <input type="text" name="task_name" id="taskname"><br>
+                <label for="taskdesc">Task Description</label>
+                <textarea type="text" name="task_desc" id="taskdesc"></textarea><br>
+                <label for="deadlinedate">Deadline date</label>
+                <input type="date" name="deadline_date" id="deadlinedate"><br>
+                <button class="crt_task_main">
+                    Submit
+                </button>
+            </form>
+        </body>
+    </html>

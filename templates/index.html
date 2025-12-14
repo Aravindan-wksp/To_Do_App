@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>
+               Home - Page
+            </title>
+            <link rel="stylesheet" href="static/main.css">
+        </head>
+
+        <body>
+            <h2>
+                Welcome {{ name }}
+            </h2>
+            <a class="create_tasks" href="{{ url_for('createTask') }}">
+                Create Tasks
+            </a>
+        </body>
+    </html>
